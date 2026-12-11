@@ -1,0 +1,9 @@
+{
+  "version": 1,
+  "kind": "cli",
+  "setup": [
+    ["python3", "-B", "-m", "compileall", "-q", "stratalog", "stratalog_demo.py", "tests"]
+  ],
+  "verify": ["python3", "-B", "-m", "unittest", "discover", "-s", "tests", "-p", "test_*.py", "-v"],
+  "demo": ["python3", "-B", "-m", "stratalog_demo"]
+}

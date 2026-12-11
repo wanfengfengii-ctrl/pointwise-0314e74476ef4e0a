@@ -15,3 +15,7 @@ credentials.json
 *token*.json
 *.pem
 *.key
+
+# stratalog local runtime data produced by the demo / test suite
+.stratalog-demo-data/
+.test-data/
